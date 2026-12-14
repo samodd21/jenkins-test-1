@@ -10,7 +10,7 @@ pipeline {
 
     environment {
         DEPLOY_USER = 'deploy'
-        DEPLOY_HOST = '192.168.182.135'
+        DEPLOY_HOST = '172.25.182.135'
         DEPLOY_PATH = '/var/www/jenkins-site'
     }
 
